@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Mesh</PackageProjectUrl>
     <PackageId>Mesh</PackageId>
     <Description>Internal pub/sub event bus with in-process default and a pluggable transport (IEventBus).</Description>
+    <PackageTags>dotnet;csharp;event-bus;pubsub;messaging;events</PackageTags>
     <RootNamespace>Mesh</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
