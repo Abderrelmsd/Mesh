@@ -6,7 +6,7 @@ All notable changes to Mesh are recorded here. The format follows [Keep a Change
 
 ### Changed
 
-- NuGet package ID is now `abderrelmsd.Mesh` (the `abderrelmsd.` prefix avoids clashes on nuget.org). Namespaces and assembly names are unchanged. Packages come from nuget.org, so the GitHub Packages feed and its sign-in are gone from `nuget.config` and CI.
+- NuGet package ID is now `Abderrelmsd.Mesh` (the `Abderrelmsd.` prefix avoids clashes on nuget.org). Namespaces and assembly names are unchanged. Packages come from nuget.org, so the GitHub Packages feed and its sign-in are gone from `nuget.config` and CI.
 
 ### Added
 
