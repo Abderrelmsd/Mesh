@@ -7,7 +7,7 @@ Use it to let packages react to each other without direct coupling, for example 
 ## Install
 
 ```bash
-dotnet add package Mesh
+dotnet add package abderrelmsd.Mesh
 ```
 
 ## Quick start
