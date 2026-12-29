@@ -6,6 +6,7 @@ All notable changes to Mesh are recorded here. The format follows [Keep a Change
 
 ### Changed
 
+- Depends on `Abderrelmsd.Relay` 0.4.0; the package version is 0.4.1.
 - Requires .NET 11 (was .NET 10), with the newest stable libraries; the package version is 0.4.0.
 - Now includes the work from the feature branches (`feature/durable`, `feature/mesh-broadcast`, `feature/stable-keys`); the package version is 0.3.0. Earlier history lives on those branches.
 - NuGet package ID is now `Abderrelmsd.Mesh` (the `Abderrelmsd.` prefix avoids clashes on nuget.org). Namespaces and assembly names are unchanged. Packages come from nuget.org, so the GitHub Packages feed and its sign-in are gone from `nuget.config` and CI.
